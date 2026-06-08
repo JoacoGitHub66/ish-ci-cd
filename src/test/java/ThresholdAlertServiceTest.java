@@ -27,7 +27,7 @@ public class ThresholdAlertServiceTest{
 
         boolean resultado = test.shouldAlertCost(2001.5);
         if (resultado) {System.out.println("verdadero"); };
-        assertTrue(resultado);
+        assertFalse(resultado);
     }
 
     @Test

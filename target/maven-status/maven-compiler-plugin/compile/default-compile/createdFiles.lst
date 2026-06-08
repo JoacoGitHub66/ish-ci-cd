@@ -1,0 +1,17 @@
+Bicicleta.class
+AlwaysAlertService.class
+FakeLogger.class
+Logger.class
+AlertObserver.class
+TransportMonitor.class
+Taxi.class
+Main.class
+ThresholdAlertService.class
+TransportObserver.class
+Colectivo.class
+TransportSnapshot.class
+ILogger.class
+ConsolePrinter.class
+AlertService.class
+NeverAlertService.class
+TransportStrategy.class
